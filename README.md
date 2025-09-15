@@ -1,0 +1,2 @@
+# IOT-Based-Gas-Pipe-Leakage-Detector-C-Arduino-ESP8266-GSM-
+IoT-based Gas Leakage Detector using Arduino, ESP8266, MQ-9 sensor &amp; GSM for real-time alerts and monitoring.  Smart IoT BOT for gas leakage detection with SMS alerts, Wi-Fi control, and real-time visualization via InfluxDB &amp; Grafana.  Embedded IoT solution for detecting hazardous gas leaks with mobility, cloud integration, and alert system.
